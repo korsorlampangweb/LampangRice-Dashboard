@@ -1,0 +1,21 @@
+﻿sheet,file,rows,columns,non_empty_cells,formula_cells,csv_rows_match,csv_columns_match,cell_values_match,merged_cells,blank_cells_in_exported_range,validation_status
+เนื้อที่ทำการเกษตร,01_เนื้อที่ทำการเกษตร.csv,92,5,460,0,True,True,True,0,0,PASS
+area,02_area.csv,663,69,16986,1986,True,True,True,0,28761,PASS
+พื้นที่ข้าว GAP,03_พื้นที่ข้าว GAP.csv,92,5,409,0,True,True,True,0,51,PASS
+ราคาเมล็ดพันธุ์ข้าว,04_ราคาเมล็ดพันธุ์ข้าว.csv,22,6,132,0,True,True,True,0,0,PASS
+ต้นทุนข้าวนาปี,05_ต้นทุนข้าวนาปี.csv,6,4,24,0,True,True,True,0,0,PASS
+ต้นทุนข้าวนาปรัง,06_ต้นทุนข้าวนาปรัง.csv,6,4,24,0,True,True,True,0,0,PASS
+price,07_price.csv,37,8,259,0,True,True,True,0,37,PASS
+ricemill,08_ricemill.csv,200,9,1601,0,True,True,True,0,199,PASS
+OTOP,09_OTOP.csv,456,4,1824,0,True,True,True,0,0,PASS
+ผู้ประกอบการแปรรูปข้าว,10_ผู้ประกอบการแปรรูปข้าว.csv,92,4,368,0,True,True,True,0,0,PASS
+วิสาหกิจชุมชน,11_วิสาหกิจชุมชน.csv,40,5,200,0,True,True,True,0,0,PASS
+พื้นที่ปลูกข้าวรับน้ำชลประทาน,12_พื้นที่ปลูกข้าวรับน้ำชลประทาน.csv,71,5,355,0,True,True,True,0,0,PASS
+บ่อจิ๋วในไร่นา,13_บ่อจิ๋วในไร่นา.csv,92,5,449,0,True,True,True,0,11,PASS
+ปริมาณน้ำฝน,14_ปริมาณน้ำฝน.csv,253,6,1518,0,True,True,True,0,0,PASS
+ปริมาณน้ำอ่างใหญ่กลาง,15_ปริมาณน้ำอ่างใหญ่กลาง.csv,67,10,666,0,True,True,True,0,4,PASS
+สถานีสูบน้ำ,16_สถานีสูบน้ำ.csv,96,5,479,0,True,True,True,0,1,PASS
+ปริมาณน้ำในอ่างขนาดเล็ก,17_ปริมาณน้ำในอ่างขนาดเล็ก.csv,325,8,2578,0,True,True,True,0,22,PASS
+ปริมาณน้ำอ่างขนาดเล็กรายอำเภอ,18_ปริมาณน้ำอ่างขนาดเล็กรายอำเภอ.csv,92,5,460,0,True,True,True,0,0,PASS
+ศูนย์ข้าวชุมชน,19_ศูนย์ข้าวชุมชน.csv,40,10,400,0,True,True,True,0,0,PASS
+RiceDatasource,20_RiceDatasource.csv,20,4,80,0,True,True,True,0,0,PASS
